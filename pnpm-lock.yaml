@@ -21,8 +21,8 @@ importers:
         specifier: ^7.0.0
         version: 7.1.6(@types/node@26.6.1)(esbuild@0.28.2)(jiti@2.7.0)(solid-js@1.9.21)(yaml@2.9.1)
       '@solid-primitives/upload':
-        specifier: ^0.1.3
-        version: 0.1.5(solid-js@1.9.21)
+        specifier: ^0.2.0
+        version: 0.2.0(solid-js@1.9.21)
       astro:
         specifier: ^7.0.0
         version: 7.4.5(@netlify/blobs@11.1.9)(@types/node@26.6.1)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
@@ -1573,13 +1573,13 @@ packages:
   '@so-ric/colorspace@1.1.6':
     resolution: {integrity: sha512-/KiKkpHNOBgkFJwu9sh48LkHSMYGyuTcSFK/qMBdnOAlrRJzRSXAOFB5qwzaVQuDl8wAvHVMkaASQDReTahxuw==}
 
-  '@solid-primitives/upload@0.1.5':
-    resolution: {integrity: sha512-oUmLcN8vxtz838wK9egwk+PtftT7XYPEnKN8llqqIA2inlLuHp5Kx/lbWyUFK2IteqNukiQWfieUQPjGEodOog==}
+  '@solid-primitives/upload@0.2.0':
+    resolution: {integrity: sha512-dqazelR5ZCt3l+bl/FykySh/Gro/8XgsrDE2NgfMRKSLkcydLl8TPklDjd781mSGAbM5Va4kHg9tp/SV4niTDw==}
     peerDependencies:
       solid-js: ^1.6.12
 
-  '@solid-primitives/utils@6.4.1':
-    resolution: {integrity: sha512-ISSB5QX1qP2ynrheIpYwc4oKR5Ny4siNuUyf1qZniy+Il+p/PtDB0QK1Dnle8noiHpwRD3gpPdubOC3qI/Zamg==}
+  '@solid-primitives/utils@6.4.3':
+    resolution: {integrity: sha512-pA2KlF4s+tQEFWB403KY7+iRxykvd6GFjzTazgGSV54hi+p+Q52cChe4kU2+z0ietQu67VmHh7xxNmU1NEqUnw==}
     peerDependencies:
       solid-js: ^1.6.12
 
@@ -6120,12 +6120,12 @@ snapshots:
       color: 5.0.3
       text-hex: 1.0.0
 
-  '@solid-primitives/upload@0.1.5(solid-js@1.9.21)':
+  '@solid-primitives/upload@0.2.0(solid-js@1.9.21)':
     dependencies:
-      '@solid-primitives/utils': 6.4.1(solid-js@1.9.21)
+      '@solid-primitives/utils': 6.4.3(solid-js@1.9.21)
       solid-js: 1.9.21
 
-  '@solid-primitives/utils@6.4.1(solid-js@1.9.21)':
+  '@solid-primitives/utils@6.4.3(solid-js@1.9.21)':
     dependencies:
       solid-js: 1.9.21
 
